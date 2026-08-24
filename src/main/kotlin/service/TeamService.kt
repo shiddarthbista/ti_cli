@@ -10,7 +10,7 @@ class TeamService {
     val teamSpirit = Team(
         name = "Team Spirit",
         region = Region.EEU,
-        alias = listOf("spirit"),
+        alias = listOf("spirit","Espirit"),
         players = listOf(
             Player("Yatoro", 23, Role.CARRY, "Ukraine"),
             Player("Larl", 24, Role.MID, "Russia"),
